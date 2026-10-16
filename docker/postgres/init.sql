@@ -1,0 +1,2 @@
+CREATE DATABASE relay_test;
+GRANT ALL PRIVILEGES ON DATABASE relay_test TO relay;
