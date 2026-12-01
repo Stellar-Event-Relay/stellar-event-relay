@@ -4,9 +4,6 @@ Self-hosted, multi-tenant webhook delivery for Stellar payments and Soroban cont
 events. Built for teams that need signed, retried, replayable notifications without
 running Redis, Kafka, or a third-party delivery vendor.
 
-> Testnet only in the current release. Not affiliated with the Stellar Development
-> Foundation.
-
 ## Status
 
 The monorepo is functional end to end: NestJS API, Postgres outbox and worker, Next.js dashboard,
